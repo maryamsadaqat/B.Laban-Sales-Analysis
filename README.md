@@ -35,12 +35,11 @@ Linear models underfit because the bill is a *product* of features, which a line
 
 ```
 B.Laban/
-├── CT-24015_CT-24012_CT-24005.ipynb   notebook: Phase 1 (preprocessing) + Phase 2 (modelling)
+├── b.laban sales prediction.ipynb
 ├── blaban_train.csv / blaban_test.csv                raw data
 ├── blaban_train_cleaned.csv / blaban_test_cleaned.csv  cleaned data
 ├── blaban_unseen_predictions.csv      predictions for blaban_test.csv
 ├── app/                               Streamlit app
-├── docs/                              project report and presentation
 └── requirements.txt
 ```
 
