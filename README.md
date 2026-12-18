@@ -74,7 +74,3 @@ The app rebuilds the final model from `blaban_train_cleaned.csv` if `app/model.j
 - Tree models cannot predict outside the range they saw (unit price 40–180, quantity 1–11).
 - The data covers January to mid-April 2024 and the discount has only four values (0, 5, 10, 15%).
 - The tuning grid was small; the best `n_estimators` sat at the edge of it.
-
-## Authors
-
-Maryam Sadaqat, Ayesha Imran, Palwisha Hussain
