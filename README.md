@@ -58,7 +58,7 @@ B.Laban/
 pip install -r requirements.txt
 ```
 
-**Notebook:** open `CT-24015_CT-24012_CT-24005.ipynb` in Jupyter or VS Code and run all cells (keep the CSV files next to it).
+**Notebook:** open `b.laban sales prediction` in Jupyter or VS Code and run all cells (keep the CSV files next to it).
 
 **App:**
 ```bash
